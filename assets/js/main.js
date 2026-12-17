@@ -140,7 +140,7 @@ document.addEventListener("DOMContentLoaded", function () {
        只替換舊遊戲端 Google Drive，其他更新包/VPN 不動
     ===================================================== */
 
-    const latestGameDownload = "https://drive.google.com/file/d/1-41cX2leuns7sA_5X5FxnQ4iRhg060jC/view?usp=sharing";
+    const latestGameDownload = "https://drive.google.com/file/d/1e0Zlfo8Lg_uIenDjEYy33EPxzNq2lZ15/view?usp=sharing";
     const oldGameDownloadIds = [
         "1GjtTT_5wJdJLuzgSfAWV2UmaBE596nsu",
         "1xlXZ_ythiusF5bQHtUShktqWeOPySFxH",
