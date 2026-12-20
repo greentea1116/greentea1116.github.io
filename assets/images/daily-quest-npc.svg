@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
-<title id="title">每日任務 NPC 示意圖</title><desc id="desc">小白天堂每日任務 NPC 與八個任務地區的示意圖</desc>
+<title id="title">每日任務 NPC 示意圖</title><desc id="desc">龍曜星境天堂每日任務 NPC 與八個任務地區的示意圖</desc>
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0b10"/><stop offset="1" stop-color="#251509"/></linearGradient><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe39a"/><stop offset="1" stop-color="#a66c1b"/></linearGradient><style>text{font-family:'Microsoft JhengHei','Noto Sans TC',Arial,sans-serif}.t{font-size:44px;font-weight:900;fill:#ffe5a0}.s{font-size:22px;fill:#c7b48b}.h{font-size:26px;font-weight:900;fill:#ffe0a0}.p{font-size:21px;fill:#d7c6a1}.tag{font-size:20px;font-weight:900;fill:#201205}</style></defs>
 <rect width="1200" height="760" rx="28" fill="url(#bg)"/><rect x="30" y="30" width="1140" height="700" rx="24" fill="none" stroke="#c89436" stroke-width="3" opacity=".75"/>
 <text x="600" y="82" text-anchor="middle" class="t">每日任務 NPC</text><text x="600" y="120" text-anchor="middle" class="s">DB 設定：w_狩獵怪物任務，共 8 個地區</text>
